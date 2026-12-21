@@ -10,7 +10,7 @@ BlackEngine 增益/减益运行时：Buff 定义、叠层模式（refresh/stack/
 
 - Buff 定义：`StackMode`、`MaxStacks`、`DurationMs`、`TickMs`、`Dispelable`、分类与属性修正（`AddBuffDef`、`AddModifier`）
 - `Apply` / `Remove(force)` / `Clear` / `DispelCategory` / `HasBuff` / `GetStacks` / `InstanceCount`
-- `Update(dtMs)`：到期移除、推进周期 tick，并返回产生的事件数
+- `Update(dtMs)`：到期移除、推进周期 tick，返回本次到期移除的实例数（事件通过 `DrainEvents` 获取）
 - `SumModifier(stat)`：按层数汇总所有激活的固定与百分比属性修正
 - `DrainEvents` 事件日志与 `LoadConfig` JSON 加载
 - 默认资源位于 `src/resources/`，测试夹具位于 `tests/resources/`

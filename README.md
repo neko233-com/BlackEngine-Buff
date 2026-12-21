@@ -10,7 +10,7 @@ Part of the `BlackEngine-*` engine library family. Depends on `wang-json` (`wjso
 
 - Buff definitions with `StackMode`, `MaxStacks`, `DurationMs`, `TickMs`, `Dispelable`, category and stat modifiers (`AddBuffDef`, `AddModifier`)
 - `Apply` / `Remove(force)` / `Clear` / `DispelCategory` / `HasBuff` / `GetStacks` / `InstanceCount`
-- `Update(dtMs)`: expires instances, advances periodic ticks and returns emitted event count
+- `Update(dtMs)`: expires instances, advances periodic ticks and returns the number of expired instances (events go to `DrainEvents`)
 - `SumModifier(stat)`: aggregates active flat and percent modifiers scaled by stack count
 - Event log via `DrainEvents` and JSON loader `LoadConfig`
 - Default resources under `src/resources/`, test fixtures under `tests/resources/`
