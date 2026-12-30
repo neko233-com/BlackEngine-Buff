@@ -3,7 +3,7 @@ import WangJson;
 pub class Validation { Ok: bool; Error: string; }
 
 pub fn ManifestJson() -> string {
-    return r#"{"name":"blackengine-buff","version":"0.1.0","kind":"engine-library","entry":"src/Lib.wang","capabilities":["stack-modes","duration","periodic-ticks","stat-modifiers","dispel","events","json-config"]}"#;
+    return r#"{"name":"blackengine-buff","version":"0.1.1","kind":"engine-library","entry":"src/Lib.wang","capabilities":["stack-modes","duration","periodic-ticks","stat-modifiers","dispel","events","json-config"]}"#;
 }
 
 pub fn ValidateManifest(text: string) -> Validation {

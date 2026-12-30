@@ -1,6 +1,6 @@
 [package]
 name = "blackengine-buff"
-version = "0.1.0"
+version = "0.1.1"
 entry = "src/Lib.wang"
 description = "Engine buff/debuff runtime for BlackEngine: stack modes, durations, periodic ticks, stat modifiers, dispel, events, JSON config"
 authors = ["Neko"]
