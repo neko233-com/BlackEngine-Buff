@@ -4,7 +4,7 @@
 
 BlackEngine 增益/减益运行时：Buff 定义、叠层模式（refresh/stack/extend/ignore）、持续时间与周期跳数、按层数缩放的固定/百分比属性修正、按类别驱散、强制移除、事件与 JSON 配置。
 
-属于 `BlackEngine-*` 游戏引擎专属库家族。JSON 解析与资源校验依赖 `wang-json`（`wjson`）。
+属于 `BlackEngine-*` 游戏引擎专属库家族。JSON 解析与资源校验依赖 `wang-json`（`WangJson`）。
 
 ## 特性
 
@@ -25,7 +25,7 @@ BlackEngine-Buff/
 ├── README-CN.md
 ├── src/
 │   ├── Lib.wang          # 运行时 API（入口）
-│   ├── Resources.wang    # manifest/config 校验（wjson）
+│   ├── Resources.wang    # manifest/config 校验（WangJson）
 │   └── resources/        # 库自带的默认资源
 │       ├── manifest.json
 │       └── default-buffs.json
@@ -57,3 +57,9 @@ wang test --native tests/Buff.test.wang
 ## 许可证
 
 见 `LICENSE`。
+
+## Wang / BlackEngine 兼容范围
+
+要求 Wang **1.0.11**，声明 BlackEngine **>=0.5.0**。以 `wang-toolchain.toml`、`blackengine-module.toml` 和不可变 v3 `wang.lock` 为准；`WangJson` 固定提交 `773cb30ac82968053c8108b3193bffce6f522b84`，不得隐式更新锁文件。
+
+官方 Wang v1.0.11 Mac ARM64（`CWANG=0`）实测：严格所有权检查通过；Source VM、WBC、Native 各 **4/4**，覆盖 `Buff.test.wang`、`Fixture.test.wang`、`Resources.test.wang`。这是本库的定向验证，并不代表未来引擎版本或其它目标已验证。
